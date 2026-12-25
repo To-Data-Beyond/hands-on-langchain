@@ -16,6 +16,8 @@ Companion code for the book **[_Hands-On LangChain: Build LLM Applications and A
   />
 </p>
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. This book has its own page there: [Hands-On LangChain](https://todatabeyond.com/books/hands-on-langchain).
+
 Every chapter that contains code has a runnable Jupyter notebook here. The outputs shown in the book were produced by running these notebooks against **LangChain 1.x**.
 
 ## Setup
