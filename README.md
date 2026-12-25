@@ -1,6 +1,6 @@
 # Hands-On LangChain — Notebooks
 
-Companion code for the book **[_Hands-On LangChain: Build LLM Applications and AI Agents with LangChain, LangGraph, LangMem, and LangSmith_](youssefhosni.gumroad.com/l/fowkx)** by **Youssef Hosni**.
+Companion code for the book **[_Hands-On LangChain: Build LLM Applications and AI Agents with LangChain, LangGraph, LangMem, and LangSmith_](https://youssefhosni.gumroad.com/l/fowkx)** by **Youssef Hosni**.
 
 <p align="center">
   <img
